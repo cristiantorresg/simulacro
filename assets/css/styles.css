@@ -1,0 +1,170 @@
+
+/* =================================
+   TEMA DIURNO
+================================= */
+
+:root {
+    --bg: #FBF3EC;
+    --surface: #FFFAF6;
+    --tint: #F2E6E9;
+    --text: #27192C;
+    --muted: #604D61;
+    --line: #DECBD4;
+    --control: #9B7C94;
+    --accent: #922055;
+    --mint: #165E59;
+    --action-bg: #922055;
+    --action-text: #FFF9F5;
+    --focus: #6D1769;
+    --invalid: #A32044;
+    --font-heading: "Barlow Condensed", sans-serif;
+    --font-body: Arial, Helvetica, sans-serif;
+    --font-highlight: Georgia, serif;
+}
+
+/* =================================
+   TEMA OSCURO
+================================= */
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #150F20;
+        --surface: #21172C;
+        --tint: #1C1427;
+        --text: #FFF2EA;
+        --muted: #D5C4D5;
+        --line: #45334D;
+        --control: #917C97;
+        --accent: #FFABD0;
+        --mint: #8AECE3;
+        --action-bg: #FFABD0;
+        --action-text: #311629;
+        --focus: #8AECE3;
+        --invalid: #FF9BA7;
+    }
+}
+
+/* =================================
+   ESTILOS GENERALES
+================================= */
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 16px
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+.text-highlight {
+    font-family: var(--font-highlight);
+    font-style: italic;
+    font-weight: normal;
+    color: var(--accent);
+}
+
+
+/* =================================
+   BOTONES
+================================= */
+
+/* Botón principal */
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 44px;
+    padding: 12px 22px;
+
+    background-color: var(--action-bg);
+    color: var(--action-text);
+
+    border: 1px solid var(--action-bg);
+    border-radius: 999px;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover del botón principal */
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+}
+
+/* Active del botón principal */
+
+.btn-primary:active {
+    transform: scale(0.97);
+}
+
+/* Botón secundario */
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 44px;
+    padding: 12px 22px;
+
+    background-color: transparent;
+    color: var(--text);
+
+    border: 1px solid var(--control);
+    border-radius: 999px;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover del botón secundario */
+
+.btn-secondary:hover {
+    background-color: var(--tint);
+    border-color: var(--accent);
+}
+
+/* Active del botón secundario */
+
+.btn-secondary:active {
+    transform: scale(0.97);
+}
+
+/* Foco visible para ambos botones */
+
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 4px;
+}
+
+/* Botones deshabilitados */
+
+.btn-primary:disabled,
+.btn-secondary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}

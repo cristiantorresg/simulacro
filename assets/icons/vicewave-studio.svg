@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="204" viewBox="0 0 117 51" role="img" aria-labelledby="title">
+  <title id="title">ViceWave Studio</title>
+  <g>
+    <!-- Icon -->
+    <rect x="7.8" y="7.2" width="37.5" height="38" rx="8.2" fill="#21152F"/>
+    <!-- Stylized W -->
+    <path d="M13.2 16.1 L21.2 34.2 Q21.8 35.5 23 35.5 Q24.1 35.5 24.7 34.2 L30.3 22.4 L35.8 34.2 Q36.4 35.5 37.5 35.5 Q38.7 35.5 39.3 34.2 L43.2 25.1"
+          fill="none" stroke="#E78BC6" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Cyan wave accent -->
+    <path d="M35.4 13.5 H42.5" fill="none" stroke="#76D9D4" stroke-width="1.65" stroke-linecap="round"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="50.5" y="23.2" fill="#21152F" font-family="Arial, Helvetica, sans-serif" font-size="14.4" font-weight="700" letter-spacing="-0.65">ViceWave</text>
+  <text x="50.8" y="37.2" fill="#51445D" font-family="Arial, Helvetica, sans-serif" font-size="8.3" font-weight="600" letter-spacing="2.35">STUDIO</text>
+</svg>
